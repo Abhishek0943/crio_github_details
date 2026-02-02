@@ -1,0 +1,98 @@
+body {
+  background: gainsboro;
+  margin: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+
+main {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  width: 500px;
+  height: auto;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1, p {
+  text-align: center;
+  margin: 0;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 420px;
+  background-color: cadetblue;
+  border: none;
+  border-radius: 5px;
+  height: 30px;
+}
+
+.btn {
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  border: none;
+}
+
+.searchbtn {
+   background-color: #007bff;
+   color: #fff;
+}
+
+.before-search {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.after-search {
+  display: flex;
+  margin: 10px 0 0;
+}
+
+.rendered-names,
+.rendered-numbers,
+.rendered-details,
+.rendered-result {
+  display: flex;
+  gap: 10px;
+}
+
+.rendered-names,
+.rendered-numbers {
+  margin-bottom: 10px;
+}
+
+img {
+  width: 65px;
+  border-radius: 50%;
+}
+
+.rendered-result {
+  gap: 20px;
+}
+
+.rendered-numbers .btn {
+  background-color: azure;
+  border: 1px solid gainsboro;
+}
+
+.rendered-numbers span {
+  font-weight: 700;
+}
+
+.rendered-details {
+  gap: 10px;
+}
+
+.hide {
+  display: none;
+}
